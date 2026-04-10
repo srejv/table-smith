@@ -1,0 +1,68 @@
+{
+  "name": "tablesmith",
+  "displayName": "TableSmith",
+  "description": "Generate and refresh lookup tables from comment directives across C, C++, Rust, JavaScript, TypeScript, and Python.",
+  "version": "0.1.0",
+  "publisher": "srejv",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.99.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "lut",
+    "table",
+    "codegen",
+    "c",
+    "cpp",
+    "rust",
+    "javascript",
+    "typescript",
+    "python"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "tablesmith.regenerateLuts",
+        "title": "TableSmith: Regenerate LUTs",
+        "category": "TableSmith"
+      }
+    ],
+    "configuration": {
+      "title": "TableSmith",
+      "properties": {
+        "tablesmith.cppDeclarationPrefix": {
+          "type": "string",
+          "default": "static constexpr",
+          "scope": "resource",
+          "markdownDescription": "Declaration prefix used for generated C++ LUTs. Set this to values like `static constexpr`, `constexpr`, `constinit`, or an empty string."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "lint": "eslint src --ext ts",
+    "pretest": "npm run compile && npm run lint",
+    "test": "node ./out/test/runTest.js",
+    "package": "vsce package",
+    "publish": "vsce publish"
+  },
+  "devDependencies": {
+    "@types/mocha": "^10.0.10",
+    "@types/node": "^20.17.30",
+    "@types/vscode": "^1.99.0",
+    "@typescript-eslint/eslint-plugin": "^8.31.1",
+    "@typescript-eslint/parser": "^8.31.1",
+    "@vscode/test-electron": "^2.4.1",
+    "@vscode/vsce": "^3.2.2",
+    "eslint": "^8.57.1",
+    "mocha": "^10.8.2",
+    "typescript": "^5.8.3"
+  }
+}
