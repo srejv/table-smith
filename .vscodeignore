@@ -3,5 +3,7 @@
 src/**
 tsconfig.json
 .eslintrc.json
+.gitignore
+out/test/**
 **/*.map
 **/*.ts

@@ -1,23 +1,54 @@
 {
   "name": "tablesmith",
   "displayName": "TableSmith",
-  "description": "Generate and refresh lookup tables from comment directives across C, C++, Rust, JavaScript, TypeScript, and Python.",
+  "description": "Generate and refresh LUTs from comment directives in C, C++, Rust, JavaScript, TypeScript, and Python.",
   "version": "0.1.0",
   "publisher": "srejv",
   "license": "MIT",
   "icon": "assets/icon.png",
+  "author": {
+    "name": "Oscar Dragén",
+    "url": "https://github.com/srejv"
+  },
+  "homepage": "https://github.com/srejv/table-smith#readme",
+  "bugs": {
+    "url": "https://github.com/srejv/table-smith/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/srejv/table-smith.git"
+  },
+  "markdown": "github",
+  "galleryBanner": {
+    "color": "#102b45",
+    "theme": "dark"
+  },
   "engines": {
     "vscode": "^1.99.0"
   },
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": true
+    },
+    "virtualWorkspaces": {
+      "supported": true
+    }
+  },
   "categories": [
+    "Programming Languages",
     "Other"
   ],
   "keywords": [
     "lut",
+    "lookup-table",
     "table",
     "codegen",
+    "code-generation",
     "c",
     "cpp",
+    "constexpr",
+    "embedded",
+    "firmware",
     "rust",
     "javascript",
     "typescript",
